@@ -1,0 +1,160 @@
+{
+  "version": "18",
+  "created": "2026-11-29T13:46:01+00:00",
+  "meta": {
+    "trained_through": "2026-11-28",
+    "n_train": 96829,
+    "test_brier": 0.05894,
+    "report": {
+      "status": "ready",
+      "train_days": [
+        "2026-11-04",
+        "2026-11-26"
+      ],
+      "test_days": [
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "n_train": 88806,
+      "n_test": 8023,
+      "test_ghost_rate": 0.0698,
+      "constant": {
+        "brier": 0.06511,
+        "log_loss": 0.2547,
+        "roc_auc": 0.5,
+        "avg_precision": 0.07,
+        "ghosts_in_riskiest_10pct": 0.138
+      },
+      "history": {
+        "brier": 0.05953,
+        "log_loss": 0.2314,
+        "roc_auc": 0.743,
+        "avg_precision": 0.249,
+        "ghosts_in_riskiest_10pct": 0.366
+      },
+      "model": {
+        "brier": 0.05894,
+        "log_loss": 0.2228,
+        "roc_auc": 0.751,
+        "avg_precision": 0.257,
+        "ghosts_in_riskiest_10pct": 0.361
+      },
+      "calibration": [
+        {
+          "predicted": 0.038,
+          "actual": 0.038,
+          "n": 6337
+        },
+        {
+          "predicted": 0.143,
+          "actual": 0.137,
+          "n": 1142
+        },
+        {
+          "predicted": 0.239,
+          "actual": 0.228,
+          "n": 276
+        },
+        {
+          "predicted": 0.347,
+          "actual": 0.252,
+          "n": 159
+        },
+        {
+          "predicted": 0.438,
+          "actual": 0.435,
+          "n": 69
+        },
+        {
+          "predicted": 0.557,
+          "actual": 0.6,
+          "n": 25
+        }
+      ]
+    },
+    "version": "18"
+  },
+  "report": {
+    "status": "ready",
+    "train_days": [
+      "2026-11-04",
+      "2026-11-26"
+    ],
+    "test_days": [
+      "2026-11-27",
+      "2026-11-28"
+    ],
+    "n_train": 88806,
+    "n_test": 8023,
+    "test_ghost_rate": 0.0698,
+    "constant": {
+      "brier": 0.06511,
+      "log_loss": 0.2547,
+      "roc_auc": 0.5,
+      "avg_precision": 0.07,
+      "ghosts_in_riskiest_10pct": 0.138
+    },
+    "history": {
+      "brier": 0.05953,
+      "log_loss": 0.2314,
+      "roc_auc": 0.743,
+      "avg_precision": 0.249,
+      "ghosts_in_riskiest_10pct": 0.366
+    },
+    "model": {
+      "brier": 0.05894,
+      "log_loss": 0.2228,
+      "roc_auc": 0.751,
+      "avg_precision": 0.257,
+      "ghosts_in_riskiest_10pct": 0.361
+    },
+    "calibration": [
+      {
+        "predicted": 0.038,
+        "actual": 0.038,
+        "n": 6337
+      },
+      {
+        "predicted": 0.143,
+        "actual": 0.137,
+        "n": 1142
+      },
+      {
+        "predicted": 0.239,
+        "actual": 0.228,
+        "n": 276
+      },
+      {
+        "predicted": 0.347,
+        "actual": 0.252,
+        "n": 159
+      },
+      {
+        "predicted": 0.438,
+        "actual": 0.435,
+        "n": 69
+      },
+      {
+        "predicted": 0.557,
+        "actual": 0.6,
+        "n": 25
+      }
+    ]
+  },
+  "decision": {
+    "triggers": [
+      "data drift (op_rate_7d PSI 1.80)"
+    ],
+    "test_days": [
+      "2026-11-27",
+      "2026-11-28"
+    ],
+    "challenger_brier": 0.05894,
+    "champion_brier": 0.05894,
+    "champion_version": "17",
+    "promoted": false,
+    "reason": "challenger Brier 0.05894 vs champion 0.05894 on the same days"
+  },
+  "status": "rejected",
+  "reason": "challenger Brier 0.05894 vs champion 0.05894 on the same days"
+}
