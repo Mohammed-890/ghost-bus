@@ -27,3 +27,4 @@
 {"n": 1737, "brier": 0.03066, "ghost_rate": 0.038, "predicted_ghost_rate": 0.0545, "model_version": "17", "day": "2026-12-06"}
 {"n": 3797, "brier": 0.05153, "ghost_rate": 0.0603, "predicted_ghost_rate": 0.0756, "model_version": "17", "day": "2026-12-07"}
 {"n": 4173, "brier": 0.04054, "ghost_rate": 0.0474, "predicted_ghost_rate": 0.0741, "model_version": "17", "day": "2026-12-08"}
+{"n": 4112, "brier": 0.04128, "ghost_rate": 0.0469, "predicted_ghost_rate": 0.0693, "model_version": "17", "day": "2026-12-09"}
