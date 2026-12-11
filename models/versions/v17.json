@@ -166,6 +166,6 @@
     "promoted": true,
     "reason": "challenger Brier 0.05646 vs champion 0.05703 on the same days"
   },
-  "status": "champion",
-  "reason": ""
+  "status": "retired",
+  "reason": "replaced by v29"
 }
